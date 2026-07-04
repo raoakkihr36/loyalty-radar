@@ -1,0 +1,16 @@
+tenure,Contract,MonthlyCharges,churn_probability,risk_tier,recommended_action
+1,Month-to-month,95.1,0.9385166863187685,High,Offer 1-year contract discount; Bundle free tech support
+1,Month-to-month,95.45,0.9273632957971293,High,Offer 1-year contract discount; Bundle free tech support
+7,Month-to-month,99.25,0.9261052416429857,High,Offer 1-year contract discount; Bundle free tech support
+7,Month-to-month,101.95,0.9236070589682812,High,Offer 1-year contract discount; Bundle free tech support
+1,Month-to-month,85.05,0.9214045192299941,High,Offer 1-year contract discount; Bundle free tech support
+2,Month-to-month,84.05,0.9207723865782408,High,Offer 1-year contract discount; Bundle free tech support
+3,Month-to-month,96.6,0.920568068094392,High,Offer 1-year contract discount; Bundle free tech support
+3,Month-to-month,100.95,0.9200803938130385,High,Offer 1-year contract discount; Bundle free tech support
+3,Month-to-month,105.9,0.919742360693862,High,Offer 1-year contract discount; Bundle free tech support
+7,Month-to-month,94.1,0.9182432214153472,High,Offer 1-year contract discount; Bundle free tech support
+4,Month-to-month,83.25,0.9162129295468712,High,Offer 1-year contract discount; Bundle free tech support
+4,Month-to-month,84.6,0.9158624966454751,High,Offer 1-year contract discount; Bundle free tech support
+1,Month-to-month,88.35,0.9123431546871679,High,Offer 1-year contract discount; Bundle free tech support
+14,Month-to-month,95.6,0.9122504440445566,High,Offer 1-year contract discount; Bundle free tech support
+1,Month-to-month,89.55,0.9107855091903259,High,Offer 1-year contract discount; Bundle free tech support
